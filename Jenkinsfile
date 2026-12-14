@@ -4,7 +4,7 @@ pipeline {
   environment {
   IMAGE_NAME = 'inventario-express'
   IMAGE_TAG  = "${env.BUILD_NUMBER}"
-  PATH = PATH = "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;${env.PATH}"
+  PATH = "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;${env.PATH}"
 }
 
   stages {
