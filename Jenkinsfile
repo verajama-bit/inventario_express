@@ -1,11 +1,11 @@
 pipeline {
   agent any
 
-  environment {
-  IMAGE_NAME = 'inventario-express'
-  IMAGE_TAG  = "${env.BUILD_NUMBER}"
-  PATH = "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;${env.PATH}"
-}
+    environment {
+    IMAGE_NAME = 'inventario-express'
+    IMAGE_TAG  = "${env.BUILD_NUMBER}"
+    PATH = "C:\\Windows\\System32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0;C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;${env.PATH}"
+  }
 
   stages {
     stage('1. Validación del código') {
